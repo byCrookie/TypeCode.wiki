@@ -1,8 +1,6 @@
-# Documentation
+# Configuration.cfg.xml
 
-## Configuration.cfg.xml
-
-### AssemblyRoot
+## AssemblyRoot
 Combine multiple assembly targets into group to prioritize.
 
 * Path -> Root-Path
@@ -14,7 +12,7 @@ Combine multiple assembly targets into group to prioritize.
 </AssemblyRoot>
 ```
 
-### IncludeAssemblyPattern
+## IncludeAssemblyPattern
 Use regex patterns for including assemblies in assembly root
 
 * Value -> Regex-Pattern
@@ -23,7 +21,7 @@ Use regex patterns for including assemblies in assembly root
 <IncludeAssemblyPattern>^(?=.*\bNonic\b)(?=.*\b.dll\b).*$</IncludeAssemblyPattern>
 ```
 
-### AssemblyGroup
+## AssemblyGroup
 Combine multiple assembly targets into group to prioritize.
 
 * Name -> Used to display assembly priority menu
@@ -35,7 +33,7 @@ Combine multiple assembly targets into group to prioritize.
 </AssemblyGroup>
 ```
 
-### AssemblyPath
+## AssemblyPath
 Select parent directories of assemblies by using relative path to assembly root
 
 * Value -> Relative path to parent directory of assemblies
@@ -45,7 +43,7 @@ Select parent directories of assemblies by using relative path to assembly root
 <AssemblyPath Priority="1">TypeCode\src\TypeCode.Console\bin\Debug\net5.0</AssemblyPath>
 ```
 
-### AssemblyPathSelector
+## AssemblyPathSelector
 Select parent directories of assemblies by using regex pattern and relative path
 
 * Value -> Relative path to parent directory selected by regex pattern
@@ -55,7 +53,7 @@ Select parent directories of assemblies by using regex pattern and relative path
 <AssemblyPathSelector Priority="1" Selector="TypeCode_(*)">bin\Debug\net5.0</AssemblyPathSelector>
 ```
 
-### Full Example
+## Full Example
 ```XML
 <AssemblyRoot Path="M:\Development\Home\" Priority="1">
     <IncludeAssemblyPattern>^(?=.*\bNonic\b)(?=.*\b.dll\b).*$</IncludeAssemblyPattern>
@@ -72,9 +70,9 @@ Select parent directories of assemblies by using regex pattern and relative path
 </AssemblyRoot>
 ```
 
-## Features
+# Features
 
-### Specflow-Table Generation
+## Specflow-Table Generation
 Generates specflow tables for classes using the required properties for the specflow test not failing.
 
 ```C#
@@ -82,7 +80,7 @@ Generates specflow tables for classes using the required properties for the spec
 | AG1 | TODO | 0 | TODO |
 ```
 
-### Unit-Test Dependency Generation
+## Unit-Test Dependency Generation
 Generates the needed dependencies for the unit-test class. It uses FakeItEasy-Syntax.
 
 ```C#
@@ -107,7 +105,7 @@ public void TestInitialize()
 }
 ```
 
-### Unit-Test Dependency Generation
+## Unit-Test Dependency Generation
 Generates the needed dependencies for the unit-test class. It uses FakeItEasy-Syntax.
 
 ```C#
@@ -132,7 +130,7 @@ public void TestInitialize()
 }
 ```
 
-### Composer Generation
+## Composer Generation
 Generates a composer with all subclasses by an interface. It uses factory design from https://github.com/byCrookie/Framework.NET.
 
 ```C#
@@ -158,7 +156,7 @@ public IEnumerable<ITypeCodeStrategy> Compose()
 }
 ```
 
-### Mapper Generation
+## Mapper Generation
 Generates a mapper between two classes using properties with similar names.
 
 ```C#
@@ -177,7 +175,7 @@ public TypeCodeConfiguration MapTo(XmlTypeCodeConfiguration xmlTypeCodeConfigura
 };
 ```
 
-### Builder Generation
+## Builder Generation
 Generates a builder for a class using builder pattern.
 
 ```C#
