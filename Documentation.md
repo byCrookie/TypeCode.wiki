@@ -1,4 +1,6 @@
-# Configuration.cfg.xml
+# Configuration
+
+The configuration is located in the Configuration.cfg.xml
 
 ## AssemblyRoot
 Combine multiple assembly targets into group to prioritize.
